@@ -1,0 +1,41 @@
+{
+  "currentMenu": [],
+  "pastFavourites": [
+    {
+      "id": 1,
+      "name": "Butter Chicken Naanwich",
+      "description": "Naan sandwich with butter chicken, masala sauce and mozzarella.",
+      "category": "Naanwiches",
+      "price": null,
+      "image": "https://images.openai.com/static-rsc-4/TUBkhnWNTPZZzHkqzO-y4fxuNCKefi2ufL-NMtifvz3q2iM7K69edTSIkgjYrBCZNCn0mN2QqI3WzrMWSIYWUNwkTvzMxqWf4gsgFdcI8VY7_O_3x-HewHkok1vDZq6SbkgrabodBghqqJ9ye9gn1wyaZmtbFSIw2VaqfuY2QDc?purpose=inline",
+      "availability": "unverified"
+    },
+    {
+      "id": 2,
+      "name": "Keema Chacos",
+      "description": "Spiced lamb or beef served in crispy tortilla shells with fresh toppings.",
+      "category": "Chacos",
+      "price": null,
+      "image": "https://images.openai.com/static-rsc-4/-U-VdN-khtwmZURIso1UhrK6U_-MJ4yVy_BnI1hwJuYTYQ9BEmLAONq2P0IjWFqcypeW7QHOrpvs80vLCI0-lqQ76cwcpGho-y7tK2BK_z7abL0PYvUsdQSQbTXr2wvJqmxzT1wNpecw1lumwO1yTskssANmAhuLuJxyTRbFcG4?purpose=inline",
+      "availability": "unverified"
+    },
+    {
+      "id": 3,
+      "name": "Delhi Dip",
+      "description": "Crispy flatbread served with tangy chutneys and spiced potato filling.",
+      "category": "Street Food",
+      "price": null,
+      "image": "https://images.openai.com/static-rsc-4/mFLryix2VX4Ofn6NzC6s6f28bSlj_YKi03TwAsMRi72xc-z_89Kk98IV_dguCs1EUlz-9-Ddcfg5th30--dV499H_GyRMK6wsCzJRXrPiYuJMNHzkIWoY0hmYt8hffY8cUKoh_hLBPImlJdai8QVpq20cl2uAjtZ84IyjXOlVZc?purpose=inline",
+      "availability": "unverified"
+    },
+    {
+      "id": 4,
+      "name": "Bowlly Naan",
+      "description": "Loaded naan bowl with your choice of curry, rice, and fresh toppings.",
+      "category": "Naanwiches",
+      "price": null,
+      "image": "https://images.openai.com/static-rsc-4/aHrYuHNOKN0fq4q9jpo9Qz_7Zlj9R8fMwPQ1dJ9MYzc9NRzM8UirDs0MadbeM7QG59pwZq_oNgx1Q_v9_J40QvNZ0JmFX1VJEhqg6jXmpy0opO-v3mIEMPPmGmnCBm11Iwp_werPsfBh4pw9__RRoIdJDs2xLcejPhCzRLCH4GY?purpose=inline",
+      "availability": "unverified"
+    }
+  ]
+}

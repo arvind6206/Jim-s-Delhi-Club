@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mustard: #E5AD32;
+  --color-chilli-red: #B83A29;
+  --color-cream: #FAF3E3;
+  --color-charcoal: #201E1B;
+  --color-olive-green: #41523B;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #FAF3E3;
+  color: #201E1B;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Bricolage Grotesque', sans-serif;
+}

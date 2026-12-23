@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "src": "https://images.openai.com/static-rsc-4/TUBkhnWNTPZZzHkqzO-y4fxuNCKefi2ufL-NMtifvz3q2iM7K69edTSIkgjYrBCZNCn0mN2QqI3WzrMWSIYWUNwkTvzMxqWf4gsgFdcI8VY7_O_3x-HewHkok1vDZq6SbkgrabodBghqqJ9ye9gn1wyaZmtbFSIw2VaqfuY2QDc?purpose=inline",
+      "alt": "Butter Chicken Naanwich",
+      "category": "food"
+    },
+    {
+      "id": 2,
+      "src": "https://images.openai.com/static-rsc-4/-U-VdN-khtwmZURIso1UhrK6U_-MJ4yVy_BnI1hwJuYTYQ9BEmLAONq2P0IjWFqcypeW7QHOrpvs80vLCI0-lqQ76cwcpGho-y7tK2BK_z7abL0PYvUsdQSQbTXr2wvJqmxzT1wNpecw1lumwO1yTskssANmAhuLuJxyTRbFcG4?purpose=inline",
+      "alt": "Keema Chacos",
+      "category": "food"
+    },
+    {
+      "id": 3,
+      "src": "https://images.openai.com/static-rsc-4/mFLryix2VX4Ofn6NzC6s6f28bSlj_YKi03TwAsMRi72xc-z_89Kk98IV_dguCs1EUlz-9-Ddcfg5th30--dV499H_GyRMK6wsCzJRXrPiYuJMNHzkIWoY0hmYt8hffY8cUKoh_hLBPImlJdai8QVpq20cl2uAjtZ84IyjXOlVZc?purpose=inline",
+      "alt": "Delhi Dip",
+      "category": "food"
+    },
+    {
+      "id": 4,
+      "src": "https://images.openai.com/static-rsc-4/aHrYuHNOKN0fq4q9jpo9Qz_7Zlj9R8fMwPQ1dJ9MYzc9NRzM8UirDs0MadbeM7QG59pwZq_oNgx1Q_v9_J40QvNZ0JmFX1VJEhqg6jXmpy0opO-v3mIEMPPmGmnCBm11Iwp_werPsfBh4pw9__RRoIdJDs2xLcejPhCzRLCH4GY?purpose=inline",
+      "alt": "Bowlly Naan",
+      "category": "food"
+    }
+  ]
+}
