@@ -5,10 +5,10 @@ export default function GallerySection() {
   const previewImages = galleryData.images.slice(0, 4)
 
   return (
-    <section className="py-16 md:py-24 bg-cream">
+    <section className="py-16 md:py-24 bg-[#FAF3E3]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-charcoal mb-4">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#201E1B] mb-4">
             Gallery
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
@@ -34,7 +34,7 @@ export default function GallerySection() {
         <div className="text-center mt-12">
           <Link
             to="/gallery"
-            className="inline-flex items-center space-x-2 border-2 border-chilli-red text-chilli-red px-8 py-3 rounded-full font-semibold hover:bg-chilli-red hover:text-cream transition-all duration-300"
+            className="inline-flex items-center space-x-2 border-2 border-[#B83A29] text-[#B83A29] px-8 py-3 rounded-full font-semibold hover:bg-[#B83A29] hover:text-[#FAF3E3] transition-all duration-300"
           >
             <span>View Full Gallery</span>
           </Link>

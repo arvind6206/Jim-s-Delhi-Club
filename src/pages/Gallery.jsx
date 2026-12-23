@@ -9,7 +9,7 @@ export default function Gallery() {
   const [selectedImage, setSelectedImage] = useState(null)
 
   return (
-    <div className="min-h-screen bg-cream pt-20">
+    <div className="min-h-screen bg-[#FAF3E3] pt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <SectionHeading
           title="Gallery"
@@ -50,9 +50,9 @@ export default function Gallery() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.5, delay: 0.5 }}
-          className="mt-12 bg-olive-green rounded-2xl p-8 text-cream text-center"
+          className="mt-12 bg-[#41523B] rounded-2xl p-8 text-[#FAF3E3] text-center"
         >
-          <Camera size={32} className="mx-auto mb-4 text-mustard" />
+          <Camera size={32} className="mx-auto mb-4 text-[#E5AD32]" />
           <h3 className="text-xl font-bold mb-2">Follow Us on Instagram</h3>
           <p className="text-gray-300 mb-6">
             See more of our dishes and daily updates on our Instagram profile
@@ -61,7 +61,7 @@ export default function Gallery() {
             href={restaurant.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center space-x-2 bg-mustard text-charcoal px-6 py-3 rounded-full font-semibold hover:bg-cream transition-all duration-300"
+            className="inline-flex items-center space-x-2 bg-[#E5AD32] text-[#201E1B] px-6 py-3 rounded-full font-semibold hover:bg-[#FAF3E3] transition-all duration-300"
           >
             <span>Follow @jims_delhi_club</span>
           </a>
@@ -79,7 +79,7 @@ export default function Gallery() {
           >
             <button
               onClick={() => setSelectedImage(null)}
-              className="absolute top-4 right-4 text-white hover:text-mustard transition-colors"
+              className="absolute top-4 right-4 text-white hover:text-[#E5AD32] transition-colors"
               aria-label="Close lightbox"
             >
               <X size={32} />

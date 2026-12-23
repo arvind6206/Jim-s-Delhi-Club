@@ -8,18 +8,18 @@ export default function MenuCard({ item }) {
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
         />
         {item.availability === 'unverified' && (
-          <span className="absolute top-4 right-4 bg-mustard text-charcoal text-xs font-semibold px-3 py-1 rounded-full">
+          <span className="absolute top-4 right-4 bg-[#E5AD32] text-[#201E1B] text-xs font-semibold px-3 py-1 rounded-full">
             Past Favourite
           </span>
         )}
       </div>
       <div className="p-6">
-        <h3 className="text-xl font-bold text-charcoal mb-2">{item.name}</h3>
+        <h3 className="text-xl font-bold text-[#201E1B] mb-2">{item.name}</h3>
         <p className="text-gray-600 text-sm mb-4 line-clamp-3">{item.description}</p>
         <div className="flex items-center justify-between">
-          <span className="text-sm text-olive-green font-medium">{item.category}</span>
+          <span className="text-sm text-[#41523B] font-medium">{item.category}</span>
           {item.price ? (
-            <span className="text-lg font-bold text-chilli-red">£{item.price}</span>
+            <span className="text-lg font-bold text-[#B83A29]">£{item.price}</span>
           ) : (
             <span className="text-sm text-gray-400">Price to be verified</span>
           )}

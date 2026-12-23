@@ -5,10 +5,10 @@ export default function FeaturedMenu() {
   const featuredItems = menuData.pastFavourites.slice(0, 3)
 
   return (
-    <section className="py-16 md:py-24 bg-cream">
+    <section className="py-16 md:py-24 bg-[#FAF3E3]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-charcoal mb-4">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#201E1B] mb-4">
             Club Favourites
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
@@ -29,18 +29,18 @@ export default function FeaturedMenu() {
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 {item.availability === 'unverified' && (
-                  <span className="absolute top-4 right-4 bg-mustard text-charcoal text-xs font-semibold px-3 py-1 rounded-full">
+                  <span className="absolute top-4 right-4 bg-[#E5AD32] text-[#201E1B] text-xs font-semibold px-3 py-1 rounded-full">
                     Past Favourite
                   </span>
                 )}
               </div>
               <div className="p-6">
-                <h3 className="text-xl font-bold text-charcoal mb-2">{item.name}</h3>
+                <h3 className="text-xl font-bold text-[#201E1B] mb-2">{item.name}</h3>
                 <p className="text-gray-600 text-sm mb-4 line-clamp-2">{item.description}</p>
                 <div className="flex items-center justify-between">
-                  <span className="text-sm text-olive-green font-medium">{item.category}</span>
+                  <span className="text-sm text-[#41523B] font-medium">{item.category}</span>
                   {item.price ? (
-                    <span className="text-lg font-bold text-chilli-red">£{item.price}</span>
+                    <span className="text-lg font-bold text-[#B83A29]">£{item.price}</span>
                   ) : (
                     <span className="text-sm text-gray-400">Price to be verified</span>
                   )}
@@ -53,7 +53,7 @@ export default function FeaturedMenu() {
         <div className="text-center mt-12">
           <Link
             to="/menu"
-            className="inline-flex items-center space-x-2 border-2 border-chilli-red text-chilli-red px-8 py-3 rounded-full font-semibold hover:bg-chilli-red hover:text-cream transition-all duration-300"
+            className="inline-flex items-center space-x-2 border-2 border-[#B83A29] text-[#B83A29] px-8 py-3 rounded-full font-semibold hover:bg-[#B83A29] hover:text-[#FAF3E3] transition-all duration-300"
           >
             <span>View Full Menu</span>
           </Link>

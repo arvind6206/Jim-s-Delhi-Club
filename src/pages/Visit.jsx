@@ -7,7 +7,7 @@ export default function Visit() {
   const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(restaurant.address)}`
 
   return (
-    <div className="min-h-screen bg-cream pt-20">
+    <div className="min-h-screen bg-[#FAF3E3] pt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <SectionHeading
           title="Visit Us"
@@ -24,11 +24,11 @@ export default function Visit() {
           >
             <div className="bg-white rounded-2xl p-6 shadow-lg">
               <div className="flex items-start space-x-4">
-                <div className="bg-mustard/20 p-3 rounded-full">
-                  <MapPin className="text-mustard" size={24} />
+                <div className="bg-[#E5AD32]/20 p-3 rounded-full">
+                  <MapPin className="text-[#E5AD32]" size={24} />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-charcoal mb-2">Address</h3>
+                  <h3 className="text-xl font-bold text-[#201E1B] mb-2">Address</h3>
                   <p className="text-gray-600">{restaurant.address}</p>
                 </div>
               </div>
@@ -36,11 +36,11 @@ export default function Visit() {
 
             <div className="bg-white rounded-2xl p-6 shadow-lg">
               <div className="flex items-start space-x-4">
-                <div className="bg-mustard/20 p-3 rounded-full">
-                  <Clock className="text-mustard" size={24} />
+                <div className="bg-[#E5AD32]/20 p-3 rounded-full">
+                  <Clock className="text-[#E5AD32]" size={24} />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-charcoal mb-2">Opening Hours</h3>
+                  <h3 className="text-xl font-bold text-[#201E1B] mb-2">Opening Hours</h3>
                   {restaurant.openingHours.length > 0 ? (
                     <ul className="space-y-1 text-gray-600">
                       {restaurant.openingHours.map((hours, index) => (
@@ -56,17 +56,17 @@ export default function Visit() {
 
             <div className="bg-white rounded-2xl p-6 shadow-lg">
               <div className="flex items-start space-x-4">
-                <div className="bg-mustard/20 p-3 rounded-full">
-                  <Camera className="text-mustard" size={24} />
+                <div className="bg-[#E5AD32]/20 p-3 rounded-full">
+                  <Camera className="text-[#E5AD32]" size={24} />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-charcoal mb-2">Service Type</h3>
+                  <h3 className="text-xl font-bold text-[#201E1B] mb-2">Service Type</h3>
                   <p className="text-gray-600 mb-4">{restaurant.serviceType}</p>
                   <a
                     href={restaurant.instagram}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center space-x-2 text-chilli-red hover:text-mustard transition-colors font-medium"
+                    className="inline-flex items-center space-x-2 text-[#B83A29] hover:text-[#E5AD32] transition-colors font-medium"
                   >
                     <span>Follow on Instagram</span>
                     <ExternalLink size={16} />
@@ -99,7 +99,7 @@ export default function Visit() {
               href={googleMapsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="block w-full bg-chilli-red text-cream text-center py-4 rounded-xl font-semibold hover:bg-charcoal transition-all duration-300 shadow-lg hover:shadow-xl"
+              className="block w-full bg-[#B83A29] text-[#FAF3E3] text-center py-4 rounded-xl font-semibold hover:bg-[#201E1B] transition-all duration-300 shadow-lg hover:shadow-xl"
             >
               Get Directions on Google Maps
             </a>
@@ -110,7 +110,7 @@ export default function Visit() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.3 }}
-          className="bg-olive-green rounded-2xl p-8 text-cream text-center"
+          className="bg-[#41523B] rounded-2xl p-8 text-[#FAF3E3] text-center"
         >
           <h3 className="text-2xl font-bold mb-4">Come Hungry</h3>
           <p className="text-gray-200 mb-6 max-w-2xl mx-auto">
@@ -120,7 +120,7 @@ export default function Visit() {
             href={restaurant.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center space-x-2 bg-mustard text-charcoal px-6 py-3 rounded-full font-semibold hover:bg-cream transition-all duration-300"
+            className="inline-flex items-center space-x-2 bg-[#E5AD32] text-[#201E1B] px-6 py-3 rounded-full font-semibold hover:bg-[#FAF3E3] transition-all duration-300"
           >
             <Camera size={20} />
             <span>Check Instagram for Current Hours</span>
